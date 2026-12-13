@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#23342d" />
+  <title>Гостевой дом «Ала-Тоо» — Каракол</title>
+  <meta name="description" content="Тёплый гостевой дом в Караколе: номера, завтрак, трансфер и поездки в горы. Забронируйте в WhatsApp." />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a href="#top" class="brand" data-text="name">Ала-Тоо</a>
+    <nav id="main-nav" aria-label="Основная навигация">
+      <a href="#rooms" data-i18n="navRooms">Номера</a><a href="#services" data-i18n="navServices">Услуги</a><a href="#contacts" data-i18n="navContacts">Контакты</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <button class="language" type="button" aria-label="Switch language"><span class="active">RU</span><span>/</span><span>EN</span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img id="hero-image" class="hero-image" alt="Горы рядом с Караколом" fetchpriority="high" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light" data-i18n="heroKicker">Каракол, Кыргызстан</p>
+        <h1 id="hero-title" data-i18n="heroTitle">Тёплый гостевой дом<br>рядом с горами</h1>
+        <p class="hero-text" data-i18n="heroText">Тишина, домашний завтрак и всё нужное для отдыха или катания.</p>
+        <div class="hero-actions"><a class="button button-light" href="#booking" data-i18n="book">Забронировать</a><a class="button button-ghost" id="hero-whatsapp" target="_blank" rel="noopener" data-i18n="whatsapp">Написать в WhatsApp</a></div>
+      </div>
+      <div class="hero-foot"><span data-i18n="heroDistance">12 минут до центра</span><span>•</span><span data-i18n="heroSeason">всесезонный отдых</span></div>
+    </section>
+
+    <section class="section container intro" aria-labelledby="about-title">
+      <div><p class="eyebrow" data-i18n="aboutKicker">По-домашнему просто</p><h2 id="about-title" data-i18n="aboutTitle">Место, куда приятно возвращаться</h2></div>
+      <p class="lead" data-i18n="aboutText">Спокойный дом для тех, кто приехал увидеть Иссык‑Куль, пойти в горы или провести несколько тихих дней в Караколе.</p>
+      <div class="advantages" id="advantages"></div>
+    </section>
+
+    <section class="section section-sand" id="rooms" aria-labelledby="rooms-title"><div class="container"><div class="section-heading"><div><p class="eyebrow" data-i18n="roomsKicker">Для одного, пары или семьи</p><h2 id="rooms-title" data-i18n="roomsTitle">Номера</h2></div><p data-i18n="roomsNote">Чистые, тихие и без лишнего.</p></div><div class="room-grid" id="room-grid"></div></div></section>
+
+    <section class="section container" id="services" aria-labelledby="services-title"><div class="service-layout"><div><p class="eyebrow" data-i18n="servicesKicker">Соберите свою поездку</p><h2 id="services-title" data-i18n="servicesTitle">Только то, что вам нужно</h2><p class="lead" data-i18n="servicesText">Отметьте услуги — они попадут в вашу заявку. Наличие подтвердим перед бронированием.</p></div><div class="service-list" id="service-list"></div></div></section>
+
+    <section class="section booking-section" id="booking" aria-labelledby="booking-title"><div class="container booking-wrap"><div class="booking-intro"><p class="eyebrow light" data-i18n="bookingKicker">Без оплаты на сайте</p><h2 id="booking-title" data-i18n="bookingTitle">Отправьте заявку<br>за минуту</h2><p data-i18n="bookingText">Мы подтвердим наличие мест в течение 15 минут.</p><div class="booking-note"><span>⌁</span><span data-i18n="bookingHint">Заявка откроется в WhatsApp владельца</span></div></div><form id="booking-form" class="booking-form"><div class="form-grid"><label><span data-i18n="arrival">Заезд</span><input required name="arrival" type="date" /></label><label><span data-i18n="departure">Выезд</span><input required name="departure" type="date" /></label><label><span data-i18n="guests">Гости</span><select name="guests" id="guests"></select></label><label><span data-i18n="room">Номер</span><select name="room" id="room-select"></select></label></div><label><span data-i18n="selectedServices">Выбранные услуги</span><div class="form-services" id="form-services"></div></label><div class="form-grid"><label><span data-i18n="name">Ваше имя</span><input required name="name" autocomplete="name" placeholder="Айдана" /></label><label><span data-i18n="phone">Телефон / WhatsApp</span><input required name="phone" autocomplete="tel" inputmode="tel" placeholder="+996 555 000 000" /></label></div><label><span data-i18n="comment">Комментарий</span><textarea name="comment" rows="3" data-placeholder="commentPlaceholder" placeholder="Например, нужна детская кроватка"></textarea></label><button class="button button-dark" type="submit" data-i18n="sendRequest">Отправить заявку в WhatsApp</button><p class="form-result" id="form-result" aria-live="polite"></p></form></div></section>
+
+    <section class="section container" aria-labelledby="gallery-title"><div class="section-heading"><div><p class="eyebrow" data-i18n="galleryKicker">Утро здесь</p><h2 id="gallery-title" data-i18n="galleryTitle">Галерея</h2></div></div><div class="gallery" id="gallery"></div></section>
+
+    <section class="section section-sand" aria-labelledby="route-title"><div class="container route-grid"><div><p class="eyebrow" data-i18n="routeKicker">Как добраться</p><h2 id="route-title" data-i18n="routeTitle">В тихом районе Каракола</h2><p class="lead" id="address-text"></p><a class="text-link" id="map-link" target="_blank" rel="noopener" data-i18n="openMap">Открыть в Google Maps ↗</a></div><div class="map-card"><iframe id="map-frame" title="Карта расположения гостевого дома" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
+
+    <section class="section container faq" aria-labelledby="faq-title"><p class="eyebrow" data-i18n="faqKicker">Перед поездкой</p><h2 id="faq-title" data-i18n="faqTitle">Частые вопросы</h2><div id="faq-list"></div></section>
+  </main>
+
+  <footer id="contacts"><div class="container footer-grid"><div><a href="#top" class="brand" data-text="name">Ала-Тоо</a><p data-i18n="footerText">Ваш спокойный адрес в Караколе.</p></div><div><p class="footer-label" data-i18n="contactLabel">Связаться</p><a id="phone-link"></a><a id="footer-whatsapp" target="_blank" rel="noopener">WhatsApp</a><a id="instagram-link" target="_blank" rel="noopener">Instagram</a></div><div><p class="footer-label" data-i18n="addressLabel">Адрес и график</p><p id="footer-address"></p><p id="hours-text"></p></div><div class="footer-action"><a class="button button-dark" id="footer-whatsapp-button" target="_blank" rel="noopener" data-i18n="whatsapp">Написать в WhatsApp</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> <span data-text="name">Ала-Тоо</span></span><span data-i18n="footerLocal">Каракол, Кыргызстан</span></div></footer>
+  <div class="mobile-bar"><a id="mobile-call" data-i18n="call">Позвонить</a><a href="#booking" data-i18n="book">Забронировать</a></div>
+  <script src="app.js"></script>
+  <script src="motion.js"></script>
+  <script src="room-details.js"></script>
+</body>
+</html>
